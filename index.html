@@ -295,8 +295,9 @@
                 <li>
                   First-author paper accepted to the IEEE International Conference on Soft Computing
                   &amp; Machine Intelligence (ISCMI 2026): developed a symmetric best-match semantic
-                  similarity metric in Python for 30K+ card texts, showing where centroid cosine
-                  similarity fails and reaching r = 0.84 against crowd signals.
+                  similarity metric in Python for 30,970 card texts, showing where mean-pooled
+                  cosine similarity fails and reaching r = 0.84 against EDHREC community synergy
+                  scores.
                 </li>
                 <li>
                   Designed and led a 4-session technical onboarding workshop for 10+ undergraduates,
@@ -342,8 +343,11 @@
                 Short Functional Texts</strong>
               </p>
               <p class="muted">
-                Zihao Chen (first author) · Accepted to the IEEE International Conference on Soft
-                Computing &amp; Machine Intelligence (ISCMI 2026)
+                Zihao Chen, Thitima Srivatanakul, Alex Liew
+              </p>
+              <p class="muted">
+                Accepted to the IEEE International Conference on Soft Computing &amp; Machine
+                Intelligence (ISCMI 2026). Supported by NSF Awards No. 2431546 and No. 2030396.
               </p>
             </div>
 
@@ -443,41 +447,39 @@
               <div class="project-number">04</div>
               <h3>Symmetric Best-Match Semantic Similarity</h3>
               <p class="muted">
-                First-author research accepted to IEEE ISCMI 2026. A similarity metric for
-                comparing collections of short functional texts, tested on 30K+ card texts. It
-                shows where centroid cosine similarity fails and reaches r = 0.84 against crowd
-                signals.
+                First-author paper accepted to IEEE ISCMI 2026, with Thitima Srivatanakul (York
+                College) and Alex Liew (CUNY Graduate Center). The usual way to compare two
+                collections of texts averages their sentence embeddings into centroids, which
+                blurs what each text does. Using 30,970 Magic: The Gathering Commander cards, I
+                showed that this centroid method scores randomly drawn cards (0.870) above a real
+                deck with different colors (0.764). The symmetric best-match (SBM) metric instead
+                matches each card to its closest counterpart in the other deck, in both directions.
               </p>
+              <ul class="bullets muted">
+                <li>Ranked all six test conditions in the right order of strategic alignment</li>
+                <li>
+                  Correlated with EDHREC community synergy scores (Pearson r = 0.84, Spearman
+                  ρ = 0.83, n = 40)
+                </li>
+                <li>
+                  Scored real player-built decks with the same commander higher than decks with a
+                  different commander (0.774 vs 0.589)
+                </li>
+                <li>Kept the correct ordering with two more encoders: bge-m3 and Qwen3-Embedding-8B</li>
+              </ul>
               <div class="tags">
                 <span class="tag">Python</span>
+                <span class="tag">NLP</span>
                 <span class="tag">Sentence-Transformers</span>
                 <span class="tag">scikit-learn</span>
+                <span class="tag">UMAP</span>
+                <span class="tag">Scryfall API</span>
               </div>
             </article>
 
             <!-- Project Card 5 -->
             <article class="project card bento-medium">
               <div class="project-number">05</div>
-              <h3>Automated Deck Builder for Magic: The Gathering</h3>
-              <p class="muted">
-                A heuristic optimization engine for Magic: The Gathering.
-                Utilizes genetic algorithms to analyze card synergies and
-                construct balanced decks from a dataset of 30,000+ unique cards.
-              </p>
-              <div class="tags">
-                <span class="tag">Python</span>
-                <span class="tag">Machine Learning</span>
-                <span class="tag">Databases</span>
-              </div>
-              <div class="project-actions">
-                <a class="btn small" href="#" target="_blank" rel="noreferrer">Code</a>
-                <a class="btn small ghost" href="#" target="_blank" rel="noreferrer">Demo/Docs</a>
-              </div>
-            </article>
-
-            <!-- Project Card 6 -->
-            <article class="project card bento-medium">
-              <div class="project-number">06</div>
               <h3>Secure Password Storage with bcrypt</h3>
               <p class="muted">
                 A cryptographic security module implementing NIST-compliant password storage.
@@ -494,9 +496,9 @@
               </div>
             </article>
 
-            <!-- Project Card 7 (full width) -->
-            <article class="project card bento-large">
-              <div class="project-number">07</div>
+            <!-- Project Card 6 -->
+            <article class="project card bento-medium">
+              <div class="project-number">06</div>
               <h3>Portfolio CI/CD Pipeline</h3>
               <p class="muted">
                 A responsive web platform deployed via GitHub Pages.
