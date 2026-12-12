@@ -312,6 +312,46 @@ img { max-width: 100%; display: block; }
 }
 
 /* =========
+   Experience
+========= */
+.role-list {
+  display: grid;
+  gap: 16px;
+}
+
+.role-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.role h3 {
+  margin: 0;
+  color: var(--neon-cyan);
+}
+
+.role-org {
+  margin: 2px 0 0;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.role-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.role .bullets li + li { margin-top: 6px; }
+.role .tags { margin-bottom: 0; }
+
+.sub-grid { margin-top: 16px; }
+
+/* =========
    Projects
 ========= */
 /* =========
