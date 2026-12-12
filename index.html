@@ -8,21 +8,23 @@
       name="description"
       content="Zihao Chen: Computer Science student at York College (CUNY). Full-stack development, automation pipelines, and research."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
 
   <body>
     <!-- ===== Header / Nav ===== -->
-
     <header class="site-header">
       <div class="container nav-row">
-        <a class="brand" href="#top" aria-label="Go to top">
-          <span class="brand-mark">◆</span>
-          <span class="brand-text">Zihao Chen</span>
-        </a>
+        <a class="brand" href="#top">Zihao Chen</a>
 
         <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
-          ☰
+          Menu
         </button>
 
         <nav class="site-nav" id="siteNav">
@@ -41,40 +43,54 @@
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-content">
-            <h1>Hi, I’m <span class="accent">Zihao Chen</span>.</h1>
+            <h1>I build software that takes repetitive work off people’s plates</h1>
 
             <p class="subtitle">
-              Computer Science student at York College (CUNY) building full-stack apps,
-              automation pipelines, and research tools that take repetitive work off
-              people's plates, especially in education.
+              I’m Zihao Chen, a Computer Science student at York College (CUNY), graduating in
+              December 2026. Right now that means an advising platform for 150+ CS students,
+              automation pipelines for CUNY’s STEP/CSTEP programs, and NLP research accepted to
+              IEEE ISCMI 2026.
             </p>
 
             <div class="hero-actions">
-              <a class="btn primary" href="#projects">View Projects</a>
+              <a class="btn primary" href="#projects">View projects</a>
               <a class="btn" href="#contact">Contact</a>
             </div>
 
             <div class="hero-links">
               <a href="https://github.com/lenfried" target="_blank" rel="noreferrer">GitHub</a>
-              <span class="dot">•</span>
+              <span class="dot">·</span>
               <a href="https://www.linkedin.com/in/chenzihao/" target="_blank" rel="noreferrer">LinkedIn</a>
-              <span class="dot">•</span>
+              <span class="dot">·</span>
               <a href="#" target="_blank" rel="noreferrer">Resume (PDF)</a>
             </div>
           </div>
 
-          <div class="hero-card">
-            <div class="card">
-              <h2 class="card-title">Quick Snapshot</h2>
-              <ul class="checklist">
-                <li>B.S. Computer Science, York College (CUNY), December 2026 · GPA 3.97</li>
-                <li>Full-Stack Developer at York College</li>
-                <li>CUNY Tech Prep Web Development Fellow</li>
-                <li>First author, IEEE ISCMI 2026</li>
-                <li>Open to IT, software engineering, and web development roles in NYC</li>
-              </ul>
-            </div>
-          </div>
+          <aside class="card snapshot" aria-label="At a glance">
+            <h2 class="card-title">At a glance</h2>
+            <dl class="facts">
+              <div>
+                <dt>Degree</dt>
+                <dd>B.S. Computer Science, York College (CUNY)</dd>
+              </div>
+              <div>
+                <dt>Graduating</dt>
+                <dd>December 2026 · GPA 3.97</dd>
+              </div>
+              <div>
+                <dt>Now</dt>
+                <dd>Full-Stack Developer, York College<br />Web Development Fellow, CUNY Tech Prep</dd>
+              </div>
+              <div>
+                <dt>Research</dt>
+                <dd>First author, IEEE ISCMI 2026</dd>
+              </div>
+              <div>
+                <dt>Looking for</dt>
+                <dd>IT, software engineering, and web development roles in NYC</dd>
+              </div>
+            </dl>
+          </aside>
         </div>
       </section>
 
@@ -82,10 +98,9 @@
       <section class="section" id="about">
         <div class="container">
           <div class="section-head">
+            <p class="section-num">I.</p>
             <h2>About</h2>
-            <p class="muted">
-              IT, SWE, Cybersecurity · CUNY Tech Prep Fellow · NSF S-STEM Researcher
-            </p>
+            <p class="muted">IT, SWE, Cybersecurity · CUNY Tech Prep Fellow · NSF S-STEM Researcher</p>
           </div>
 
           <div class="two-col">
@@ -94,7 +109,7 @@
               <p>
                 I’m a Computer Science student at York College (CUNY), finishing my B.S. in
                 December 2026. I like building software that takes repetitive work off
-                people's plates, especially in education.
+                people’s plates, especially in education.
               </p>
 
               <p>
@@ -126,10 +141,10 @@
                 </li>
               </ul>
 
-              <div class="callout">
-                <strong>Looking for:</strong> IT, software engineering, and web development
+              <p class="callout">
+                <strong>Looking for</strong> IT, software engineering, and web development
                 roles in the NYC area.
-              </div>
+              </p>
             </div>
           </div>
         </div>
@@ -139,212 +154,193 @@
       <section class="section" id="experience">
         <div class="container">
           <div class="section-head">
+            <p class="section-num">II.</p>
             <h2>Experience</h2>
           </div>
 
           <div class="role-list">
-            <article class="card role">
-              <div class="role-head">
-                <div>
-                  <h3>Full-Stack Developer</h3>
-                  <p class="role-org">Department of Mathematics and Computer Science, York College (CUNY)</p>
+            <article class="role">
+              <p class="role-when">Jul 2026 – Present<span>Queens, NY</span></p>
+              <div class="role-body">
+                <h3>Full-Stack Developer</h3>
+                <p class="role-org">Department of Mathematics and Computer Science, York College (CUNY)</p>
+                <ul class="bullets">
+                  <li>
+                    Architect and build a modular full-stack advising platform for 150+ CS students,
+                    eliciting requirements from advisors and faculty to improve career tracking and
+                    targeted advising, and turning them into relational PostgreSQL schemas.
+                  </li>
+                  <li>
+                    Integrate AI-assisted readiness summaries through a school-hosted LLM proxy,
+                    keeping student data FERPA-compliant and on campus.
+                  </li>
+                </ul>
+                <div class="tags">
+                  <span class="tag">Next.js</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Prisma</span>
+                  <span class="tag">PostgreSQL</span>
                 </div>
-                <p class="role-meta">Jul 2026 – Present · Queens, NY</p>
-              </div>
-              <ul class="bullets">
-                <li>
-                  Architect and build a modular full-stack advising platform for 150+ CS students,
-                  eliciting requirements from advisors and faculty to improve career tracking and
-                  targeted advising, and turning them into relational PostgreSQL schemas.
-                </li>
-                <li>
-                  Integrate AI-assisted readiness summaries through a school-hosted LLM proxy,
-                  keeping student data FERPA-compliant and on campus.
-                </li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Next.js</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">Prisma</span>
-                <span class="tag">PostgreSQL</span>
               </div>
             </article>
 
-            <article class="card role">
-              <div class="role-head">
-                <div>
-                  <h3>Web Development Fellow</h3>
-                  <p class="role-org">CUNY Tech Prep</p>
+            <article class="role">
+              <p class="role-when">Jul 2026 – Present<span>New York, NY</span></p>
+              <div class="role-body">
+                <h3>Web Development Fellow</h3>
+                <p class="role-org">CUNY Tech Prep</p>
+                <ul class="bullets">
+                  <li>
+                    Build SafeWatch with a 4-person team: a live safety map for New York City
+                    residents that shows nearby police, fire, 311, and weather incidents as they're
+                    reported, with AI incident summaries, voice-note reporting, and an SOS button.
+                  </li>
+                  <li>
+                    Built web push alerts for new incidents within 1 mile of a saved location,
+                    address search with a draggable pin, and "Still there / Not there" checks that
+                    let nearby residents confirm or close community reports.
+                  </li>
+                  <li>
+                    Set up the CI/CD pipeline that deploys every merge to Azure Container Apps, and
+                    added OpenTelemetry monitoring through Azure Application Insights.
+                  </li>
+                  <li>
+                    Apply industry practices through a selective, year-long fellowship: MVC, Git/GitHub
+                    version control, agile &amp; Scrum with Trello and Slack, and test-driven development.
+                  </li>
+                </ul>
+                <div class="tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Next.js</span>
+                  <span class="tag">Redis</span>
+                  <span class="tag">Leaflet</span>
+                  <span class="tag">Azure</span>
                 </div>
-                <p class="role-meta">Jul 2026 – Present · New York, NY</p>
-              </div>
-              <ul class="bullets">
-                <li>
-                  Build SafeWatch with a 4-person team: a live safety map for New York City
-                  residents that shows nearby police, fire, 311, and weather incidents as they're
-                  reported, with AI incident summaries, voice-note reporting, and an SOS button.
-                </li>
-                <li>
-                  Built web push alerts for new incidents within 1 mile of a saved location,
-                  address search with a draggable pin, and "Still there / Not there" checks that
-                  let nearby residents confirm or close community reports.
-                </li>
-                <li>
-                  Set up the CI/CD pipeline that deploys every merge to Azure Container Apps, and
-                  added OpenTelemetry monitoring through Azure Application Insights.
-                </li>
-                <li>
-                  Apply industry practices through a selective, year-long fellowship: MVC, Git/GitHub
-                  version control, agile &amp; Scrum with Trello and Slack, and test-driven development.
-                </li>
-              </ul>
-              <div class="tags">
-                <span class="tag">React</span>
-                <span class="tag">Next.js</span>
-                <span class="tag">Redis</span>
-                <span class="tag">Leaflet</span>
-                <span class="tag">Azure</span>
               </div>
             </article>
 
-            <article class="card role">
-              <div class="role-head">
-                <div>
-                  <h3>Automation Workflow Developer</h3>
-                  <p class="role-org">
-                    Research Foundation of CUNY · NYSED STEP/CSTEP Programs
-                  </p>
+            <article class="role">
+              <p class="role-when">Apr 2026 – Present<span>New York, NY</span></p>
+              <div class="role-body">
+                <h3>Automation Workflow Developer</h3>
+                <p class="role-org">Research Foundation of CUNY · NYSED STEP/CSTEP Programs</p>
+                <ul class="bullets">
+                  <li>
+                    Engineer automated ETL pipelines in n8n, using custom server-side JavaScript
+                    validation and LLM agents to ingest, sanitize, and normalize multi-source Plone CMS
+                    submissions into PostgreSQL for 250+ student records, reducing incomplete,
+                    inconsistent, and incorrectly formatted data.
+                  </li>
+                  <li>
+                    Implement CRON triggers and webhook handlers to automate student updates, alumni
+                    tracking, and NYSED compliance reporting, reducing recurring staff workload and
+                    supporting accurate, on-time grant reporting.
+                  </li>
+                </ul>
+                <div class="tags">
+                  <span class="tag">n8n</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">ETL</span>
                 </div>
-                <p class="role-meta">Apr 2026 – Present · New York, NY</p>
-              </div>
-              <ul class="bullets">
-                <li>
-                  Engineer automated ETL pipelines in n8n, using custom server-side JavaScript
-                  validation and LLM agents to ingest, sanitize, and normalize multi-source Plone CMS
-                  submissions into PostgreSQL for 250+ student records, reducing incomplete,
-                  inconsistent, and incorrectly formatted data.
-                </li>
-                <li>
-                  Implement CRON triggers and webhook handlers to automate student updates, alumni
-                  tracking, and NYSED compliance reporting, reducing recurring staff workload and
-                  supporting accurate, on-time grant reporting.
-                </li>
-              </ul>
-              <div class="tags">
-                <span class="tag">n8n</span>
-                <span class="tag">JavaScript</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">ETL</span>
               </div>
             </article>
 
-            <article class="card role">
-              <div class="role-head">
-                <div>
-                  <h3>Intern</h3>
-                  <p class="role-org">Tech Incubator at Queens College (TIQC)</p>
+            <article class="role">
+              <p class="role-when">Jan 2026 – Jun 2026<span>Queens, NY</span></p>
+              <div class="role-body">
+                <h3>Intern</h3>
+                <p class="role-org">Tech Incubator at Queens College (TIQC)</p>
+                <ul class="bullets">
+                  <li>
+                    Redesigned a boutique bakery's Shopify storefront with custom Liquid/CSS,
+                    reworking navigation, hero messaging, and product layout per growth analysts’
+                    recommendations to increase conversion rate.
+                  </li>
+                  <li>
+                    Scripted, recorded, and edited instructional walkthroughs for the CRM platform
+                    GoHighLevel, accelerating feature adoption for small businesses.
+                  </li>
+                </ul>
+                <div class="tags">
+                  <span class="tag">Shopify</span>
+                  <span class="tag">Liquid</span>
+                  <span class="tag">CSS</span>
                 </div>
-                <p class="role-meta">Jan 2026 – Jun 2026 · Queens, NY</p>
-              </div>
-              <ul class="bullets">
-                <li>
-                  Redesigned a boutique bakery's Shopify storefront with custom Liquid/CSS,
-                  reworking navigation, hero messaging, and product layout per growth analysts’
-                  recommendations to increase conversion rate.
-                </li>
-                <li>
-                  Scripted, recorded, and edited instructional walkthroughs for the CRM platform
-                  GoHighLevel, accelerating feature adoption for small businesses.
-                </li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Shopify</span>
-                <span class="tag">Liquid</span>
-                <span class="tag">CSS</span>
               </div>
             </article>
 
-            <article class="card role">
-              <div class="role-head">
-                <div>
-                  <h3>IT Media Services Work Study</h3>
-                  <p class="role-org">York College, City University of New York</p>
-                </div>
-                <p class="role-meta">Sep 2025 – May 2026 · Queens, NY</p>
-              </div>
-              <ul class="bullets">
-                <li>Managed inventory lifecycle and tracking for campus computing and AV assets.</li>
-                <li>
-                  Configured and tested hardware deployments while enforcing strict data
-                  sanitization procedures in line with institutional IT security standards.
-                </li>
-              </ul>
-            </article>
-
-            <article class="card role">
-              <div class="role-head">
-                <div>
-                  <h3>Undergraduate Researcher &amp; Lead Peer Mentor</h3>
-                  <p class="role-org">
-                    York College, CUNY · NSF-Funded CISE Research Program
-                  </p>
-                </div>
-                <p class="role-meta">Jul 2025 – Aug 2026 · Queens, NY</p>
-              </div>
-              <ul class="bullets">
-                <li>
-                  First-author paper accepted to the IEEE International Conference on Soft Computing
-                  &amp; Machine Intelligence (ISCMI 2026): developed a symmetric best-match semantic
-                  similarity metric in Python for 30,970 card texts, showing where mean-pooled
-                  cosine similarity fails and reaching r = 0.84 against EDHREC community synergy
-                  scores.
-                </li>
-                <li>
-                  Designed and led a 4-session technical onboarding workshop for 10+ undergraduates,
-                  mentoring them through Python fundamentals, Linux CLI, and edge hardware setup to
-                  deploy a real-time OpenCV facial recognition system on Raspberry Pi.
-                </li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Sentence-Transformers</span>
-                <span class="tag">scikit-learn</span>
-                <span class="tag">OpenCV</span>
-                <span class="tag">Raspberry Pi</span>
+            <article class="role">
+              <p class="role-when">Sep 2025 – May 2026<span>Queens, NY</span></p>
+              <div class="role-body">
+                <h3>IT Media Services Work Study</h3>
+                <p class="role-org">York College, City University of New York</p>
+                <ul class="bullets">
+                  <li>Managed inventory lifecycle and tracking for campus computing and AV assets.</li>
+                  <li>
+                    Configured and tested hardware deployments while enforcing strict data
+                    sanitization procedures in line with institutional IT security standards.
+                  </li>
+                </ul>
               </div>
             </article>
 
-            <article class="card role">
-              <div class="role-head">
-                <div>
-                  <h3>Verifications Documents Administrator</h3>
-                  <p class="role-org">Maximus</p>
+            <article class="role">
+              <p class="role-when">Jul 2025 – Aug 2026<span>Queens, NY</span></p>
+              <div class="role-body">
+                <h3>Undergraduate Researcher &amp; Lead Peer Mentor</h3>
+                <p class="role-org">York College, CUNY · NSF-Funded CISE Research Program</p>
+                <ul class="bullets">
+                  <li>
+                    First-author paper accepted to the IEEE International Conference on Soft Computing
+                    &amp; Machine Intelligence (ISCMI 2026): developed a symmetric best-match semantic
+                    similarity metric in Python for 30,970 card texts, showing where mean-pooled
+                    cosine similarity fails and reaching r = 0.84 against EDHREC community synergy
+                    scores.
+                  </li>
+                  <li>
+                    Designed and led a 4-session technical onboarding workshop for 10+ undergraduates,
+                    mentoring them through Python fundamentals, Linux CLI, and edge hardware setup to
+                    deploy a real-time OpenCV facial recognition system on Raspberry Pi.
+                  </li>
+                </ul>
+                <div class="tags">
+                  <span class="tag">Sentence-Transformers</span>
+                  <span class="tag">scikit-learn</span>
+                  <span class="tag">OpenCV</span>
+                  <span class="tag">Raspberry Pi</span>
                 </div>
-                <p class="role-meta">Sep 2023 – Aug 2024 · New York, NY</p>
               </div>
-              <ul class="bullets">
-                <li>
-                  Processed and validated high volumes of sensitive eligibility documentation
-                  across eMedNY and NYSOH Marketplace systems, maintaining a 99%+ accuracy rate
-                  under state and HIPAA data privacy regulations.
-                </li>
-                <li>
-                  Handled 40+ daily inquiries via Avaya and internal databases with a 90%+
-                  first-contact resolution rate.
-                </li>
-              </ul>
+            </article>
+
+            <article class="role">
+              <p class="role-when">Sep 2023 – Aug 2024<span>New York, NY</span></p>
+              <div class="role-body">
+                <h3>Verifications Documents Administrator</h3>
+                <p class="role-org">Maximus</p>
+                <ul class="bullets">
+                  <li>
+                    Processed and validated high volumes of sensitive eligibility documentation
+                    across eMedNY and NYSOH Marketplace systems, maintaining a 99%+ accuracy rate
+                    under state and HIPAA data privacy regulations.
+                  </li>
+                  <li>
+                    Handled 40+ daily inquiries via Avaya and internal databases with a 90%+
+                    first-contact resolution rate.
+                  </li>
+                </ul>
+              </div>
             </article>
           </div>
 
           <div class="two-col sub-grid">
             <div class="card">
               <h3>Publication</h3>
-              <p>
-                <strong>Symmetric Best-Match Semantic Similarity for Comparing Collections of
-                Short Functional Texts</strong>
+              <p class="pub-title">
+                Symmetric Best-Match Semantic Similarity for Comparing Collections of Short
+                Functional Texts
               </p>
-              <p class="muted">
-                Zihao Chen, Thitima Srivatanakul, Alex Liew
-              </p>
+              <p>Zihao Chen, Thitima Srivatanakul, Alex Liew</p>
               <p class="muted">
                 Accepted to the IEEE International Conference on Soft Computing &amp; Machine
                 Intelligence (ISCMI 2026). Supported by NSF Awards No. 2431546 and No. 2030396.
@@ -364,9 +360,7 @@
                 Coursework: Data Structures &amp; Algorithms, Operating Systems, Cybersecurity,
                 Artificial Intelligence
               </p>
-              <p>
-                <strong>Stuyvesant High School</strong>
-              </p>
+              <p><strong>Stuyvesant High School</strong></p>
             </div>
           </div>
         </div>
@@ -376,13 +370,12 @@
       <section class="section" id="projects">
         <div class="container">
           <div class="section-head">
+            <p class="section-num">III.</p>
             <h2>Projects</h2>
           </div>
 
-          <div class="bento-grid">
-            <!-- Project Card 1 - Featured (large) -->
-            <article class="project card bento-large">
-              <div class="project-number">01</div>
+          <div class="project-grid">
+            <article class="project card project-wide">
               <h3>SafeWatch</h3>
               <p class="muted">
                 A live safety map for New York City residents that shows nearby police, fire,
@@ -405,9 +398,7 @@
               </div>
             </article>
 
-            <!-- Project Card 2 -->
-            <article class="project card bento-medium">
-              <div class="project-number">02</div>
+            <article class="project card">
               <h3>CS Advising Platform</h3>
               <p class="muted">
                 A modular full-stack advising platform for 150+ CS students at York College.
@@ -422,9 +413,7 @@
               </div>
             </article>
 
-            <!-- Project Card 3 -->
-            <article class="project card bento-medium">
-              <div class="project-number">03</div>
+            <article class="project card">
               <h3>Notatr: AI-Powered Notes Organizer</h3>
               <p class="muted">
                 Built at CTP Hacks 2026. Led a 4-person team to ship a working prototype in under
@@ -438,48 +427,114 @@
                 <span class="tag">Notion API</span>
               </div>
               <div class="project-actions">
-                <a class="btn small ghost" href="https://devpost.com/software/notatr" target="_blank" rel="noreferrer">Devpost</a>
+                <a class="btn small" href="https://devpost.com/software/notatr" target="_blank" rel="noreferrer">Devpost</a>
               </div>
             </article>
 
-            <!-- Project Card 4 - Featured (large) -->
-            <article class="project card bento-large">
-              <div class="project-number">04</div>
-              <h3>Symmetric Best-Match Semantic Similarity</h3>
-              <p class="muted">
-                First-author paper accepted to IEEE ISCMI 2026, with Thitima Srivatanakul (York
-                College) and Alex Liew (CUNY Graduate Center). The usual way to compare two
-                collections of texts averages their sentence embeddings into centroids, which
-                blurs what each text does. Using 30,970 Magic: The Gathering Commander cards, I
-                showed that this centroid method scores randomly drawn cards (0.870) above a real
-                deck with different colors (0.764). The symmetric best-match (SBM) metric instead
-                matches each card to its closest counterpart in the other deck, in both directions.
-              </p>
-              <ul class="bullets muted">
-                <li>Ranked all six test conditions in the right order of strategic alignment</li>
-                <li>
-                  Correlated with EDHREC community synergy scores (Pearson r = 0.84, Spearman
-                  ρ = 0.83, n = 40)
-                </li>
-                <li>
-                  Scored real player-built decks with the same commander higher than decks with a
-                  different commander (0.774 vs 0.589)
-                </li>
-                <li>Kept the correct ordering with two more encoders: bge-m3 and Qwen3-Embedding-8B</li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Python</span>
-                <span class="tag">NLP</span>
-                <span class="tag">Sentence-Transformers</span>
-                <span class="tag">scikit-learn</span>
-                <span class="tag">UMAP</span>
-                <span class="tag">Scryfall API</span>
+            <article class="project card project-wide project-research">
+              <div class="research-text">
+                <h3>Symmetric Best-Match Semantic Similarity</h3>
+                <p class="muted">
+                  First-author paper accepted to IEEE ISCMI 2026, with Thitima Srivatanakul (York
+                  College) and Alex Liew (CUNY Graduate Center). The usual way to compare two
+                  collections of texts averages their sentence embeddings into centroids, which
+                  blurs what each text does. Using 30,970 Magic: The Gathering Commander cards, I
+                  showed that this centroid method scores randomly drawn cards (0.870) above a real
+                  deck with different colors (0.764). The symmetric best-match (SBM) metric instead
+                  matches each card to its closest counterpart in the other deck, in both directions.
+                </p>
+                <ul class="bullets muted">
+                  <li>Ranked all six test conditions in the right order of strategic alignment</li>
+                  <li>
+                    Correlated with EDHREC community synergy scores (Pearson r = 0.84, Spearman
+                    ρ = 0.83, n = 40)
+                  </li>
+                  <li>
+                    Scored real player-built decks with the same commander higher than decks with a
+                    different commander (0.774 vs 0.589)
+                  </li>
+                  <li>Kept the correct ordering with two more encoders: bge-m3 and Qwen3-Embedding-8B</li>
+                </ul>
+                <div class="tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">NLP</span>
+                  <span class="tag">Sentence-Transformers</span>
+                  <span class="tag">scikit-learn</span>
+                  <span class="tag">UMAP</span>
+                  <span class="tag">Scryfall API</span>
+                </div>
               </div>
+
+              <figure class="figure">
+                <div class="legend">
+                  <span class="key key-sbm">SBM</span>
+                  <span class="key key-pcs">Mean-pooled cosine (PCS)</span>
+                </div>
+                <svg viewBox="0 0 560 264" role="img" aria-labelledby="figTitle figDesc">
+                  <title id="figTitle">Similarity to the reference deck across six conditions</title>
+                  <desc id="figDesc">
+                    SBM falls steadily from 1.000 to 0.562 as decks become less related. PCS falls
+                    to 0.764 for a deck with different colors, then rises to 0.870 for random cards.
+                  </desc>
+                  <g class="grid">
+                    <line x1="48" x2="528" y1="16" y2="16" />
+                    <line x1="48" x2="528" y1="60" y2="60" />
+                    <line x1="48" x2="528" y1="104" y2="104" />
+                    <line x1="48" x2="528" y1="148" y2="148" />
+                    <line x1="48" x2="528" y1="192" y2="192" />
+                    <line x1="48" x2="528" y1="236" y2="236" />
+                  </g>
+                  <g class="axis-y">
+                    <text x="36" y="20">1.0</text>
+                    <text x="36" y="64">0.9</text>
+                    <text x="36" y="108">0.8</text>
+                    <text x="36" y="152">0.7</text>
+                    <text x="36" y="196">0.6</text>
+                    <text x="36" y="240">0.5</text>
+                  </g>
+                  <g class="axis-x">
+                    <text x="64" y="258">1</text>
+                    <text x="156" y="258">2</text>
+                    <text x="248" y="258">3</text>
+                    <text x="340" y="258">4</text>
+                    <text x="432" y="258">5</text>
+                    <text x="524" y="258">6</text>
+                  </g>
+                  <!-- y = 236 - (v - 0.5) * 440 -->
+                  <polyline class="line-pcs" points="64,16 156,20 248,32 340,85 432,120 524,73" />
+                  <polyline class="line-sbm" points="64,16 156,48 248,87 340,170 432,207 524,209" />
+                  <g class="dots-pcs">
+                    <circle cx="64" cy="16" r="3.5" />
+                    <circle cx="156" cy="20" r="3.5" />
+                    <circle cx="248" cy="32" r="3.5" />
+                    <circle cx="340" cy="85" r="3.5" />
+                    <circle cx="432" cy="120" r="3.5" />
+                    <circle cx="524" cy="73" r="3.5" />
+                  </g>
+                  <g class="dots-sbm">
+                    <circle cx="64" cy="16" r="3.5" />
+                    <circle cx="156" cy="48" r="3.5" />
+                    <circle cx="248" cy="87" r="3.5" />
+                    <circle cx="340" cy="170" r="3.5" />
+                    <circle cx="432" cy="207" r="3.5" />
+                    <circle cx="524" cy="209" r="3.5" />
+                  </g>
+                  <g class="values">
+                    <text x="432" y="138" text-anchor="middle">0.764</text>
+                    <text x="516" y="65" text-anchor="end">0.870</text>
+                    <text x="516" y="228" text-anchor="end">0.562</text>
+                  </g>
+                </svg>
+                <figcaption>
+                  <strong>Fig. 1.</strong> Mean similarity to the reference deck over 10 commanders.
+                  Conditions: 1 itself, 2 20% of cards replaced, 3 same colors and strategy,
+                  4 same colors, different strategy, 5 different colors, 6 random legal spells.
+                  PCS scores random cards above a deck with different colors; SBM keeps falling.
+                </figcaption>
+              </figure>
             </article>
 
-            <!-- Project Card 5 -->
-            <article class="project card bento-medium">
-              <div class="project-number">05</div>
+            <article class="project card">
               <h3>Secure Password Storage with bcrypt</h3>
               <p class="muted">
                 A cryptographic security module implementing NIST-compliant password storage.
@@ -496,9 +551,7 @@
               </div>
             </article>
 
-            <!-- Project Card 6 -->
-            <article class="project card bento-medium">
-              <div class="project-number">06</div>
+            <article class="project card">
               <h3>Portfolio CI/CD Pipeline</h3>
               <p class="muted">
                 A responsive web platform deployed via GitHub Pages.
@@ -523,78 +576,77 @@
       <section class="section" id="skills">
         <div class="container">
           <div class="section-head">
+            <p class="section-num">IV.</p>
             <h2>Skills</h2>
           </div>
 
-          <div class="card">
-            <div class="skills-grid">
-              <div>
-                <h3>Languages</h3>
-                <ul class="pill-list">
-                  <li>Python</li>
-                  <li>C++</li>
-                  <li>TypeScript</li>
-                  <li>JavaScript</li>
-                  <li>SQL</li>
-                  <li>HTML/CSS</li>
-                </ul>
-              </div>
+          <div class="skills-grid">
+            <div>
+              <h3>Languages</h3>
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>C++</li>
+                <li>TypeScript</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+                <li>HTML/CSS</li>
+              </ul>
+            </div>
 
-              <div>
-                <h3>Frameworks</h3>
-                <ul class="pill-list">
-                  <li>Next.js</li>
-                  <li>React</li>
-                  <li>Node/Express</li>
-                  <li>Flask</li>
-                  <li>Prisma</li>
-                </ul>
-              </div>
+            <div>
+              <h3>Frameworks</h3>
+              <ul class="tag-list">
+                <li>Next.js</li>
+                <li>React</li>
+                <li>Node/Express</li>
+                <li>Flask</li>
+                <li>Prisma</li>
+              </ul>
+            </div>
 
-              <div>
-                <h3>Data &amp; Automation</h3>
-                <ul class="pill-list">
-                  <li>PostgreSQL</li>
-                  <li>Redis</li>
-                  <li>n8n</li>
-                  <li>ETL pipelines</li>
-                  <li>Webhooks &amp; CRON</li>
-                  <li>Plone</li>
-                </ul>
-              </div>
+            <div>
+              <h3>Data &amp; automation</h3>
+              <ul class="tag-list">
+                <li>PostgreSQL</li>
+                <li>Redis</li>
+                <li>n8n</li>
+                <li>ETL pipelines</li>
+                <li>Webhooks &amp; CRON</li>
+                <li>Plone</li>
+              </ul>
+            </div>
 
-              <div>
-                <h3>AI / ML</h3>
-                <ul class="pill-list">
-                  <li>Sentence-Transformers</li>
-                  <li>scikit-learn</li>
-                  <li>OpenCV</li>
-                  <li>LLM integration</li>
-                </ul>
-              </div>
+            <div>
+              <h3>AI / ML</h3>
+              <ul class="tag-list">
+                <li>Sentence-Transformers</li>
+                <li>scikit-learn</li>
+                <li>OpenCV</li>
+                <li>LLM integration</li>
+              </ul>
+            </div>
 
-              <div>
-                <h3>DevOps &amp; Practices</h3>
-                <ul class="pill-list">
-                  <li>Azure Container Apps</li>
-                  <li>CI/CD</li>
-                  <li>OpenTelemetry</li>
-                  <li>Linux</li>
-                  <li>Agile &amp; Scrum</li>
-                  <li>Test-driven development</li>
-                </ul>
-              </div>
+            <div>
+              <h3>DevOps &amp; practices</h3>
+              <ul class="tag-list">
+                <li>Azure Container Apps</li>
+                <li>CI/CD</li>
+                <li>OpenTelemetry</li>
+                <li>Linux</li>
+                <li>Agile &amp; Scrum</li>
+                <li>Test-driven development</li>
+              </ul>
+            </div>
 
-              <div>
-                <h3>Tools</h3>
-                <ul class="pill-list">
-                  <li>Git</li>
-                  <li>GitHub</li>
-                  <li>VS Code</li>
-                  <li>Claude Code</li>
-                  <li>Google Colab</li>
-                </ul>
-              </div>
+            <div>
+              <h3>Tools</h3>
+              <ul class="tag-list">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Claude Code</li>
+                <li>Google Colab</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -604,12 +656,13 @@
       <section class="section" id="contact">
         <div class="container">
           <div class="section-head">
+            <p class="section-num">V.</p>
             <h2>Contact</h2>
           </div>
 
           <div class="contact-grid">
             <div class="contact-image">
-              <img src="https://1drv.ms/i/c/9110f4ab3aa06f0e/IQTr_sSPD9WXT5svMaP8jsTnAYuJfx5piiFWO3-g_EL8Kf8?height=660" alt="Profile photo" />
+              <img src="https://1drv.ms/i/c/9110f4ab3aa06f0e/IQTr_sSPD9WXT5svMaP8jsTnAYuJfx5piiFWO3-g_EL8Kf8?height=660" alt="Zihao Chen" />
             </div>
 
             <div class="card">
@@ -620,19 +673,20 @@
                 to connect. Email is the best way to reach me.
               </p>
 
-              <p class="contact-line">
-                <strong>Email:</strong> <a href="mailto:chenzhcs@gmail.com">chenzhcs@gmail.com</a>
-              </p>
-
-              <p class="contact-line">
-                <strong>GitHub:</strong>
-                <a href="https://github.com/lenfried" target="_blank" rel="noreferrer">github.com/lenfried</a>
-              </p>
-
-              <p class="contact-line">
-                <strong>LinkedIn:</strong>
-                <a href="https://www.linkedin.com/in/chenzihao/" target="_blank" rel="noreferrer">linkedin.com/in/chenzihao</a>
-              </p>
+              <dl class="contact-list">
+                <div>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:chenzhcs@gmail.com">chenzhcs@gmail.com</a></dd>
+                </div>
+                <div>
+                  <dt>GitHub</dt>
+                  <dd><a href="https://github.com/lenfried" target="_blank" rel="noreferrer">github.com/lenfried</a></dd>
+                </div>
+                <div>
+                  <dt>LinkedIn</dt>
+                  <dd><a href="https://www.linkedin.com/in/chenzihao/" target="_blank" rel="noreferrer">linkedin.com/in/chenzihao</a></dd>
+                </div>
+              </dl>
             </div>
           </div>
         </div>
@@ -642,11 +696,26 @@
     <!-- ===== Footer ===== -->
     <footer class="site-footer">
       <div class="container footer-row">
-        <p class="muted">© <span id="year"></span> Zihao Chen. All rights reserved.</p>
-        <a class="muted" href="#top">Back to top ↑</a>
+        <p class="muted">© <span id="year"></span> Zihao Chen</p>
+        <a class="muted" href="#top">Back to top</a>
       </div>
     </footer>
 
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
 
+      const navToggle = document.getElementById("navToggle");
+      const siteNav = document.getElementById("siteNav");
+      navToggle.addEventListener("click", () => {
+        const open = siteNav.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", String(open));
+      });
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          siteNav.classList.remove("open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
   </body>
 </html>
